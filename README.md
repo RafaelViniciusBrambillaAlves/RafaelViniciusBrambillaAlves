@@ -41,7 +41,14 @@ Com foco em Desenvolvimento Backend e Engenharia de Dados. Aqui você encontrar�
 Aqui estão alguns dos meus projetos!
 
 ### Backend
-- **[Order fraud System (Microservices )](https://github.com/RafaelViniciusBrambillaAlves/order-fraud-system)** 🚧🚧🚧
+- **[Order Fraud System (Microservices)](https://github.com/RafaelViniciusBrambillaAlves/order-fraud-system)** 
+  ![AI Agents](https://img.shields.io/badge/AI_Agents-Assisted-8A2BE2?style=flat-square&logo=openai&logoColor=white)
+
+  Plataforma distribuída baseada em microsserviços e arquitetura orientada a eventos (EDA), desenvolvida com .NET 8, FastAPI e RabbitMQ. O projeto simula um fluxo completo de análise antifraude de pedidos, aplicando padrões utilizados em sistemas modernos de larga escala, como Saga Pattern, Transactional Outbox, Inbox Pattern e Dead Letter Queue (DLQ), além de observabilidade distribuída com OpenTelemetry, Jaeger, Prometheus e Grafana.
+
+    Foco em confiabilidade, resiliência, consistência eventual e processamento assíncrono de eventos, incluindo testes de cenários de falha e recuperação automática dos serviços.
+
+    **Stack:** .NET 8, C#, Python, FastAPI, RabbitMQ, SQL Server, MongoDB, Docker, Traefik, OpenTelemetry, Jaeger, Prometheus e Grafana.
 
 - **[PicPay Simplificado (Desafio Backend)](https://github.com/RafaelViniciusBrambillaAlves/picpay-challenge)**  
   Plataforma de pagamentos com regras de negócio para múltiplos tipos de usuário (comum e lojista), incluindo transferências e controle de saldo.  
