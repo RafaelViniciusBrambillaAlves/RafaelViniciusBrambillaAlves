@@ -36,6 +36,12 @@ Com foco em Desenvolvimento Backend e Engenharia de Dados. Aqui você encontrar�
 ![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+### 🤖 AI & Agentic Development
+![OpenAI](https://img.shields.io/badge/OpenAI-74AA9C?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-F97316?style=for-the-badge)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![AI Agents](https://img.shields.io/badge/AI_Agents-8A2BE2?style=for-the-badge)
+
 ## 🚀 Projetos
 
 Aqui estão alguns dos meus projetos!
