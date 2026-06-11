@@ -42,7 +42,6 @@ Aqui estão alguns dos meus projetos!
 
 ### Backend
 - **[Order Fraud System (Microservices)](https://github.com/RafaelViniciusBrambillaAlves/order-fraud-system)** 
-  ![AI Agents](https://img.shields.io/badge/AI_Agents-Assisted-8A2BE2?style=flat-square&logo=openai&logoColor=white)
 
   Plataforma distribuída baseada em microsserviços e arquitetura orientada a eventos (EDA), desenvolvida com .NET 8, FastAPI e RabbitMQ. O projeto simula um fluxo completo de análise antifraude de pedidos, aplicando padrões utilizados em sistemas modernos de larga escala, como Saga Pattern, Transactional Outbox, Inbox Pattern e Dead Letter Queue (DLQ), além de observabilidade distribuída com OpenTelemetry, Jaeger, Prometheus e Grafana.
 
